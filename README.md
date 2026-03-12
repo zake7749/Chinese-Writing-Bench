@@ -39,7 +39,6 @@ For the details of judgements, please refer to [zake7749/chinese-writing-bench-j
 
 Scores are averaged across all 280 writing prompts.
 
-| Model | Overall | Comprehension | Coherence | Style | Creativity | Depth | Helpfulness |
 | Model                   |   Overall |   Comprehension |   Coherence |   Style |   Creativity |   Depth |   Helpfulness |
 |:------------------------|----------------------:|------------------:|--------------------:|-------------------:|--------------:|--------------------:|----------------:|
 | Gemini-3.1-Pro          |                  7.46 |              7.51 |                7.53 |               7.53 |          7.61 |                7.32 |            7.65 |
