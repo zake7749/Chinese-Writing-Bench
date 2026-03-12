@@ -1,0 +1,7 @@
+backoff>=2.0,<3.0
+fire>=0.5
+tqdm>=4.60
+datasets>=2.14
+pandas>=1.5
+tabulate>=0.9
+openai>=1.0
